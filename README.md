@@ -1,8 +1,8 @@
 Amazon Clone Project
-Overview
+Overview :
 This is a frontend clone of the Amazon homepage built using HTML and CSS. The project replicates the basic layout and design of Amazon's landing page, including the navigation bar, hero section, product boxes, and footer.
 
-Features
+Features :
 -Amazon-style navigation bar
 -Hero banner section
 -Product category cards
